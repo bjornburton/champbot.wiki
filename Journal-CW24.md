@@ -1,6 +1,6 @@
 Geared motors are a necessity to match the low speed, high thrust we will be running, but geared or belted RC motors are expensive! The answer is three surplus B&D 12 V drills for main motors; one is a spare. These are way cheaper at only $13 each.
 
-We now have a remote. One key aspect of a diving machine's RC is the ability to TX under water. High freq. units in the upper MHz and GHz can penetrate water well so we have an old 27 MHz unit. They say 40 MHz will do too. This is a nice used digital unit only costing $20.
+We now have a remote. One key aspect of a diving machine's RC is the ability to TX under water. High freq. units in the upper MHz and GHz can't penetrate water well so we have an old 27 MHz unit. They say 40 MHz will do too. This is a nice used digital unit only costing $20.
 
 We are going to convert the two PWC signals (throttle and turn) to two PWM signals (port and starboard).
 

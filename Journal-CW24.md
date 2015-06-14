@@ -1,4 +1,4 @@
-We put the receiver on the scope, again, and the pulses are in series. Channel 1 first, thn channel two.
+We put the receiver on the scope, again, and the pulses are in series. Channel one first, rhen channel two.
 This means we can collect pulses from both without missing any.
 
 The PVC tubes for drive units the are purchased and look good. 

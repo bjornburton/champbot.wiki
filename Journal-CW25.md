@@ -2,11 +2,11 @@ Yes, the little bipolar H-briges that I got quickly went into thermal shut-down.
 
 For the props, two 3/8" bolts have been cross-drilled to accept the pins supplied with the props. Washers and Nylock nuts secure each prop against the pin. The hex-heads of the bolts have been cut-off so that they will enter the drill-chucks used on the motors. That hardware was coated with CRC Heavy Duty Corrosion Inhibitor rather than use costly stainless or brass parts. Issue: even with the key-less chucks very tight, there is slippage; not at all uncommon for key-less. DeWalt's slip a lot and B&D are the same company. I think I'll try cutting some flats on the shafts.
 
-The drive unit housings are partially assembled: 2" schedule 40 tubes bonded into unthreaded couplings. Onto those tubes go caps that were reamed for a slip-fit and drilled for the 12mm shafts. The other side of the coupling will get the same treatment, except the caps will handle wire entry. I'm using epoxy since it's more forgiving to work with. It's one of our favourite glues. 
+The drive unit housings are partially assembled: 2" schedule 40 tubes bonded into unthreaded couplings. Onto those tubes go caps that were reamed for a slip-fit and drilled for the 12mm shafts. The other forward side of the coupling will get the same treatment, except the caps will handle wire entry. I'm using epoxy since it's more forgiving to work with. It's one of our favourite glues. 
 
-3mm thick shaft-seals will be bonded to the exterior (probably).
+3mm thick shaft-seals will be bonded to the nose of the gearbox.
 
-Next, the motors will be mounted. It will be tricky. I want the torque to be carried through the cap and back into the tube so the shaft/seal location is maintained.
+Next, the motors will be mounted through the end-cap. It may get be tricky to seal. I want the torque to be carried through the cap and back into the tube so screws will secure the cap. I have some old closed-cell EPDM (exercise mat) that should make a fair gasket except there is a risk of it popping out. Maybe I'll keep an eye out for something better. 
 
 
 

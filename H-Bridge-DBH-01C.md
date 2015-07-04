@@ -7,4 +7,4 @@ This uses a pair of LM393 dual comparators to control four ST L6384D and their M
 There's an on-board regulator, an MC34063, which can power the circuit from the main supply. This is set if R3 (SET) is closed with a 0 &Omega; resistor (not included).
 There is an analog current sensor output (CT).
 PWM goes into IN1, direction goes into IN2.
-The EN (Enable) input connects to the L6384D's pin 3 (DT/SD), a pin that both sets the dead-time and shuts it down. For this reason it should be considered open collector and not driven high. The safe bet is not to use it and let the module use it for dead-time only.
+The EN (Enable) input connects to the L6384D's pin 3 (DT/SD), a pin that both sets the dead-time and shuts it down. For this reason it should be considered open collector and not driven high. For this module, HiZ is Enabled. The safe bet is not to use it and let the module use it for dead-time only.

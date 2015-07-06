@@ -1,0 +1,1 @@
+Drive using housings, or nacelles, have been mounted to the carrier. Hinges are installed and now the lower hull/ballast it attached to that.  

@@ -7,8 +7,10 @@ Heatsink mounting is poor as it result in board warpage which results in minimal
 This uses a pair of LM393 dual comparators to control four ST L6384D and their MOSFETs. Those are nice drivers but it's important to consider that PWM must be less than 98% duty-cycle, since it uses a charge-pump that needs recovery.
 There's an on-board regulator, an MC34063, which can power the circuit from the main supply. This is set if R3 (SET) is closed with a 0 &Omega; resistor (not included).
 There is an analog current sensor output (CT).
-PWM goes into IN1, direction goes into IN2.
+
 The EN (Enable) input connects to the L6384D's pin 3 (DT/SD), a pin that both sets the dead-time and shuts it down. For this reason it should be considered open collector and not driven high. For this module, HiZ is Enabled. There is a warning in the datasheet about noise susceptibility and lead length so the safe bet is not to use it and let the module have it for it's dead-time.
+
+##PWM goes into IN1, direction goes into IN2?
 
 #Enhancements
 I've added a backing-plate of 16 ga steel with a perf-board insulating layer. This was fitted with longer M3X12 screws. Heatsink-compound was use be added too to cover surface imperfections. For long term use, a non-silicone compound should be used, or maybe a sil-pad, but I only had the cheap stuff handy.  

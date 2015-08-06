@@ -1,6 +1,6 @@
 #Overview
 This 20 A, 24 V dual H-Bridge is from Wingxing (Ebay) or Aliexpress store 325585.
-It's nice for $35. It's SMT on what looks like FR4. Build looks OK. Some solder balls but not bad. Joints look good. Connectors are of a better construction than some.
+It's nice for $25. It's SMT on what looks like FR4. Build looks OK. Some solder balls but not bad. Joints look good. Connectors are of a better construction than some.
 Heatsink mounting is poor as it result in board warpage which results in minimal contact with the MOSFETs. A backing plate would limit the warpage. There was no heat-sink compound.
 
 #Function

@@ -1,2 +1,10 @@
-The [[H Bridge DBH 01C]] is a bit more trouble than I was expecting.
-To do a straight connections could mean two timer comparators for one motor, wasting a timer. Or hacky PWM outside of proper timers. With a couple resistors (each channel) off of the PWM I could use two OC outputs to force whichever pin low on the H-Bridge, wasting two outputs. An old fashioned quad NOR (7402) is in order. With inverted inputs the logic will keep the PWM on one pin and direction on the other. As far as work it's about the same and resistors and additional outputs.
+!H-Bridge
+The [[H Bridge DBH 01C]] is a bit more trouble than I was expecting. I spent quit a while trying to get it to behave with PWM just to one pin, but is needs PWM at both. One direction is solid but the other is unstable.
+
+To do a proper, straight connection could mean two timer comparators for one motor, wasting a timer. Or hacky PWM outside of proper timers. With a couple resistors (each channel) off of the PWM I could use two OC outputs to force whichever pin low on the H-Bridge, wasting two outputs.
+
+An old fashioned quad NOR (7402) is in order. With inverted inputs the logic will keep the PWM on one pin and direction on the other. As far as work, it's about the same and resistors and additional outputs.
+
+A few 74F02 are on order from Digikey.
+
+!Motors

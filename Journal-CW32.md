@@ -5,7 +5,7 @@ To do a proper, straight connection could mean two timer comparators for one mot
 
 An old fashioned quad NOR (7402) is in order. With inverted inputs the logic will keep the PWM on one pin and direction on the other. As far as work, it's about the same as resistors and using more outputs.
 
-A few 74F02 are on order from Digikey. I like the "F" gates since they are ESD tough (unlike HC/HCT) and drive pretty hard. 
+A few 74F02 are on order from Digikey. I like the "F" gates since they are ESD tough (unlike HCT or even LS) and drive pretty hard. 
 
 # Motors
 The nacelles are a bit leaky. Not sure where the leak is yet.

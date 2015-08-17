@@ -11,7 +11,7 @@ There is an analog current sensor output (CT).
 The EN (Enable) input connects to the L6384D's pin 3 (DT/SD), a pin that both sets the dead-time and shuts it down. For this reason it should be considered open collector and not driven high. For this module, HiZ is Enabled. There is a warning in the chips datasheet about noise susceptibility and lead length so the safe bet is not to use it and let the module have it for it's dead-time.
 
 ##PWM goes into IN1, direction goes into IN2?
-I wish! This thing is an odd-ball and the datasheet is really awful. One part of the datasheet seemed to indicate that PWM is on IN1. Page two indicates that this is incorrect by giving an example titled "Simplest use" which seems to be right. Hold IN2 low and it's in forward. Hold IN1 low and it's in reverse. PWM goes to whichever pin is not low. This makes it a bit of a challenge to use with a microcontroller. 
+I wish! This thing is an odd-ball and the datasheet is really awful. One part of the datasheet seemed to indicate that PWM is on IN1. Page two indicates that this is incorrect by giving an example titled "Simplest use" which seems to be right. Hold IN2 low and it's in forward. Hold IN1 low and it's in reverse. PWM goes to whichever pin is not low. This makes it a bit of a challenge to use with a microcontroller, at least Atmels, since PWM outputs have dedicated pin assignments. 
 
 #Enhancements
 I've added a backing-plate of 16 ga steel with a perf-board insulating layer. This was fitted with longer M3X12 screws. Heatsink-compound was use be added too to cover surface imperfections. For long term use, a non-silicone compound should be used, or maybe a sil-pad, but I only had the cheap stuff handy.  

@@ -17,7 +17,7 @@ would probably need to choose either Ignite or Accuracy for the sole
 mouth action.
 
 # Response
-> "Hi,
+> Hi,
 
 > After you complete the navigation you can complete whichever of the other three obstacles you choose to do > in any order that you like.
 

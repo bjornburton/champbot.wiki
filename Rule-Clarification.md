@@ -19,7 +19,7 @@ mouth action.
 # Response
 > Hi,
 
-> After you complete the navigation you can complete whichever of the other three obstacles you choose to do > in any order that you like.
+> After you complete the navigation you can complete whichever of the other three obstacles you choose to do  in any order that you like.
 
 > Please let me know if you have any other questions.
 

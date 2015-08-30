@@ -10,5 +10,11 @@ A float hangar was made of 0.059" spring stainless (a favorite) and covered with
 # Propulsion
 The Trinket Pro's bootloader has been removed to improve boot speed. Interestingly the installed bootloader was 3465 bytes while the program is only 1723. Compared to Arduino's simple "Blink" at 1030 bytes, they are still very small for what they do.
 
+# Champacity
+It looks part Tanystropheus and part Gungan.
+The head is made of a license plate.
+The eyes are made of ping-pong balls lit by red LEDs. They will be wired CW36.
+
+
 
 

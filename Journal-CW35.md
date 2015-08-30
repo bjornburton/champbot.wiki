@@ -1,7 +1,8 @@
 # Jaw and Fire-Control
 Studs have been added to the upper hull to support fuel, ignition, jaw and antenna. 
 Terminals have been added to the actuators.
-An antenna has been formed of 0.059" spring stainless, mounted and wired.
+An antenna has been formed of 0.059" spring stainless, mounted and wired with copper braid.
+The Futaba receiver is mounted as close as possible.
 
 We housed the igniter and a 5 V regulator in a box made of some sort of copper-clad PTFE/Woven glass PCB material. Partly because it was material available, partly for wiring and mounting and partly for noise. The box has been filled with urethane foam to seal while controlling weight. It will be mounted and wired in CW36. This is an 18 A regulator on a 2 A device so it was shunted with a 28 &Omega; resistor. The TIP112 is only rated at 2 A but it should do OK.
 

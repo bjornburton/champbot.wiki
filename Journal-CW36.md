@@ -1,5 +1,6 @@
 # To do
-* Wire eye LEDs to jaw studs.
+* Wire eye LEDs to jaw studs. (Done!)
+* Install Igniter. (Done)
 * Install safety shutdown jacks and lanyard.
 * Install mains indicator LED.
 * install/wire TIP112 Darlingtons.
@@ -11,4 +12,7 @@
 * Tighten fasteners of drive-unit boom.
 * Tighten stanchion fasteners.
 * See if it still floats?
+* Paint
+* Put skin on
+
 

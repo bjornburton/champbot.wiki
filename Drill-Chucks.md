@@ -1,0 +1,1 @@
+Reversible drill chucks are secured by conventional 3/8"-24 threads and by a left-hand threaded T-25 Torx screw. Actually, I now seem to recall that's how they are from a drill I worked on once.

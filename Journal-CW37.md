@@ -1,6 +1,7 @@
 # To Do for CW37
 * Tighten nacelle clamps
-* Receiver range-check 
+* RC range-check
+* PFI test
 * See if it still floats?
 * Paint
 * Put skin on

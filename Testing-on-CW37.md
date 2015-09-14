@@ -5,7 +5,7 @@ Works great and the spark seem to cause no interference but after a couple secon
 * 315 Mhz RC had low range of maybe 60 M . Added antenna to transmitter (this gave ~150 Meters!).
 
 # Testing Drive Range
-> 150 meters. 
+* > 150 meters. 
 
 #  Testing in Water
 * Front/head is heavy.: 25 mm trimmed from the neck. But this isn't much. With 900 g forward boom buoyancy and a 400 g tail weight it should be balanced. 

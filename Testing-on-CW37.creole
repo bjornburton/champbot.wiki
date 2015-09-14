@@ -1,0 +1,13 @@
+# Testing
+* The evaporator needs work. Velocity too high through it. Needs to be bigger.:Existing small evap tube coiled back and an additional 15 cm section of 1/4" tube has been added. This seems to work better. But it still needs water to work for more than one second. 
+* Front/head is heavy.: 25 mm trimmed from the neck. But this isn't much. With 900 g forward boom buoyancy and a 400 g tail weight it should be balanced. 
+* Needs a bit more ballast overall; with 900 g of added forward boom buoyancy and 400 g of tail weight about 1500 g should do. I'll need to juggle this.
+* Outboard/forward flotation would help.
+* Stabilizing buoyancy, like pontoons, would help.:Thinking 900 g buoyancy on a forward boom.
+* Progressive flotation.: Lower section of antenna mount has this now.
+* Antenna can't get wet; need insulator.: Antenna is now RG-6 with a copper-clad steel center. The PE foam dielectric is in place. The tip is epoxied. Shield references water.
+* Re-size antenna to optimize for water.: New antenna is 31 cm for the large relative permittivity.
+* Match antenna height to to head top.: Done
+* 315 Mhz RC had low range. Add antenna to transmitter (this gave 500 feet!).
+* Switchover to dive-plane was rough. Pivots too tight.: loosened, but needs some work.
+* Drive units slipped back a bit.

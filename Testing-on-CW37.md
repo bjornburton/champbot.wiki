@@ -1,5 +1,5 @@
 # Testing Fire
-Works great and the spark seem to cause no interference but after a couple seconds is spits considerable liquid fuel. The evaporator needs work. Velocity too high through it. Needs to be bigger.:Existing small evap tube coiled back and an additional 15 cm section of 1/4" tube has been added. This seems to work better. But it still needs water to work for more than a few seconds.
+Works great and the spark seem to cause no interference but after a couple seconds it spits considerable liquid fuel. The evaporator needs work. Velocity probably too high through it, for the surface-area. Needs to be bigger.:Existing small evap tube coiled back and an additional 15 cm section of 1/4" tube has been added. This seems to work better. But it still needs water to work for more than a few seconds.
 
 # Testing Jaw Range 
 * 315 Mhz RC had low range of maybe 60 M . Added antenna to transmitter (this gave ~150 Meters!).

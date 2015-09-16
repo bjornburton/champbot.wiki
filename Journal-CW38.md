@@ -4,3 +4,9 @@ To Do
 2. Front pontoon for stability and flotation
 3. Seal butane actuator
 4. Pin drive units
+5. Fix eyes (re-coat, attach, add eyebrows)
+6. Paint
+7. Range Test
+8. Lake Test
+9. Covering
+

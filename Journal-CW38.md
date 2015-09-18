@@ -2,7 +2,7 @@ To Do
 
 1. Add rear ballast bracket and ballast (5% done)
 2. Front pontoon for stability and flotation (Done)
-3. reduce length to bot to ~100 cm (Done, 96 cm and 91.44 is legal limit)
+3. reduce length to bot to ~100 cm (Done, 96 cm and 91.44 is legal min.)
 4. Seal butane actuator (Done)
 5. Seal drive units better
 6. Pin drive units

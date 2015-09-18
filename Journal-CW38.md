@@ -10,6 +10,7 @@ To Do
 8. Add 18 cm antenna to 315 MHz transmitter. (Done)  
 9. Range Test
 10. Lake Test
+11. New RC batteries
 11. Paint
 12. Covering
 

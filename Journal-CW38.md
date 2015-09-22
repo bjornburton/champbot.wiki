@@ -10,7 +10,7 @@ Missed for this week
 
 Items Done
 
-1. Front pontoon for stability and flotation (Done)
+1. Front "drag-bar" for stability, floatation and improved rise
 2. reduce length to bot to ~100 cm (Done, 96 cm and 91.44 is legal min.)
 3. Seal butane actuator (Done)
 4. Secure thrusters better (Done)
@@ -26,6 +26,6 @@ Items Found
 2. UHF receiver broke loose with marine epoxy
 3. Needed one more 600 G weight
 4. Pretty fast, considering
-5. Rises from water under power (this was expected or, hoped for)
+5. Rises from water under power (this was improved with the "drag bar" addition)
 6. TX antenna got broke. Must fix it
 7. Has significant torque reaction to compensate for 

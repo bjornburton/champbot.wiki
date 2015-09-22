@@ -1,16 +1,20 @@
 To Do in final week
 
-1. Add rear ballast bracket and ballast (80% done)
 2. Seal drive units better
-3. Wind guard for PFI
-4. Clean igniter electrodes 
-5. Fix eyes (re-coat, attach, add eyebrows) (80% Done)
-6. New RC batteries
+5. Fix eyes (paint, attach, add eyebrows)
+6. New RC batteries (8 x AA)
 7. Add Covering (30% Done)
-8. Re-bond UHF receiver
-9. Add adjustable ballast
-10. Repair TX antenna
-11. Correct for torque reaction with shims
 12. Assemble spares kit
 13. Assemble Tool kit
-14. Final pre-launch preperation 
+14. Final pre-launch preparation 
+
+
+Done
+
+1. Added rear ballast bracket and ballast (680 g more)
+3. Wind guard for PFI (stainless from an HDD caddy)
+4. Cleaned igniter electrodes 
+8. Re-bonded UHF receiver (using plastic epoxy)
+9. Add adjustable ballast (washers on a copper pipe)
+10. Repaired TX antenna (using copper tubing, solder, copper tape and another antenna)
+11. Corrected for torque reaction with shims (guessing it's right) 

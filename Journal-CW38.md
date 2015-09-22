@@ -24,7 +24,7 @@ Items Found
 
 1. RC is working under water (not sure about real distance)
 2. UHF receiver broke loose with marine epoxy
-3. Needed one more 600 G weight
+3. Needed one more 680 G weight
 4. Pretty fast, considering
 5. Rises from water under power (this was improved with the "drag bar" addition)
 6. TX antenna got broke. Must fix it

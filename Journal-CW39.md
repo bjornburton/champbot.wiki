@@ -6,7 +6,8 @@ To Do in final week
 7. Add Covering (30% Done)
 12. Assemble spares kit
 13. Assemble Tool kit
-14. Final pre-launch preparation 
+14. Final pre-launch preparation
+15. Maybe a periodic ignition sequence?
 
 
 Done

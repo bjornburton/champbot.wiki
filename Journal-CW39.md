@@ -1,12 +1,12 @@
 To Do in final week
 
 2. Seal drive units better
-5. Fix eyes (paint, attach, add eyebrows)
+5. Fix eyes (paint, attach, add eyebrows, 50% done)
 6. New RC batteries (8 x AA)
 7. Add Covering (30% Done)
 12. Assemble spares kit
 13. Assemble Tool kit
-14. Final pre-launch preparation
+14. Final pre-launch preparation (full charge)
 15. Maybe a periodic ignition sequence?
 
 
@@ -19,3 +19,4 @@ Done
 9. Add adjustable ballast (washers on a copper pipe)
 10. Repaired TX antenna (using copper tubing, solder, copper tape and another antenna)
 11. Corrected for torque reaction with shims (guessing it's right) 
+16. Found cover screw

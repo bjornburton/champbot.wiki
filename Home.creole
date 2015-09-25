@@ -8,6 +8,7 @@ They certainly wont make this easy.
 They had capable machines last year and I'm sure their gen-2 entries will surpass those.
 
 Joseph Pasquence has some nice flames going: [[https://www.youtube.com/watch?v=Z9VM3CjIr7k]].
+That prompted us to increase our output about 20%. We are now running 2.33 g/s for about 110 kW.  Capacity is down to maybe 32 seconds. Haven't tested it but I still don't this it will be as impressive.
 
 Everyone else is playing it close to the vest. 
 

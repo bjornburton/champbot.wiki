@@ -4,8 +4,6 @@ This is a 20 Amp part that I felt was sufficient. This was determined through te
 
 During the test I had a maximum of 14.7 Amps, but I didn't monitor the battery voltage. When I tested it, the battery was certainly in a less that fully charged state.
 
-There were many dry-trials and two wet sessions where the bot performed maneuvers with a distance exceeding the expected course. In fact, the wind and waves of the latest test session exceeded that of race-day. 
-
 Prior to the race the battery was charged using the procedure recommended by the battery manufacturer (http://www.power-sonic.com/images/powersonic/technical/1277751263_20100627-TechManual-Lo.pdf). The battery was fully charged for perhaps for the first time. 
 
 During this RCA I retested with the fully-charged battery the current is about 37 amps!
@@ -13,6 +11,7 @@ During this RCA I retested with the fully-charged battery the current is about 3
 In hind sight, if I had carried the spare H-Bridge I could have changed it but I would not have caught the fact that R3, the "SET" shunt, was installed. With this part installed on the bridge, the Trinket's processor gets 12 Volts and would be destroyed. The Trinket is a quick-change part, and I did have a spare, but I'm not sure I would have discovered and repaired it in time.
 
 Root Conflict was due to a flawed test, combined with doing something new: fully charging the battery.
+
 
 
 

@@ -6,7 +6,7 @@ During the test I had a maximum of 14.7 Amps, but I didn't monitor the battery v
 
 There were many dry-trials and two wet sessions where the bot performed maneuvers with a distance exceeding the expected course. In fact, the wind and waves of the latest test session exceeded that of race-day. 
 
-Prior to the race the battery was charged using the procedure recommended by the battery manufacturer[[http://www.power-sonic.com/images/powersonic/technical/1277751263_20100627-TechManual-Lo.pdf]]. The battery was fully charged for perhaps for the first time. 
+Prior to the race the battery was charged using the procedure recommended by the battery manufacturer (http://www.power-sonic.com/images/powersonic/technical/1277751263_20100627-TechManual-Lo.pdf). The battery was fully charged for perhaps for the first time. 
 
 During this RCA I retested with the fully-charged battery the current is about 37 amps!
 

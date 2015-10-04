@@ -2,6 +2,19 @@ Lake-side I identified the defective component by cross-wiring the larboard PWM 
 
 This is a 20 Amp part that I felt was sufficient. This was determined through testing, both in water and stalled, at full voltage&mdash;or so I thought.
 
+DE PN           LOT
+M1 LR2905P215G  L6Z5 G
+M2 IRLR2905606P K7L7 M (FAILED)
+M3 LR2905P215G  L6Z5 T
+M4 IRLR2905407A AF5C M
+M5 LR2905P215G  L6Z5 U
+M6 IRLR2905650P 26MH M
+M7 LR2905P215G  L6Z5 L
+M8 FR2905Z027N  Gl25 M
+
+This is an odd mix of 5 lot-number/part-number pairs!
+Expectation is one part-number and no more than two lot-numbers.
+
 During the test I had a maximum of 14.7 Amps, but I didn't monitor the battery voltage. When I tested it, the battery was certainly in a less that fully charged state.
 
 Prior to the race the battery was charged using the procedure recommended by the battery manufacturer (http://www.power-sonic.com/images/powersonic/technical/1277751263_20100627-TechManual-Lo.pdf). The battery was fully charged for perhaps for the first time. 

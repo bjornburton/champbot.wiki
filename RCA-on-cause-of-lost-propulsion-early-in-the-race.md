@@ -28,7 +28,8 @@ During this RCA I retested with the fully-charged battery the current is about 3
 
 In hind sight, if I had carried the spare H-Bridge I could have changed it but I would not have caught the fact that R3, the "SET" shunt, was installed. With this part installed on the bridge, the Trinket's processor gets 12 Volts and would be destroyed. The Trinket is a quick-change part, and I did have a spare, but I'm not sure I would have discovered and repaired it in time.
 
-Root Conflict was due to a flawed test, combined with doing something new: fully charging the battery.
+Root Conflict was due to a flawed test & validation, combined with doing something new: fully charging the battery.
+
 
 
 

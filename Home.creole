@@ -4,5 +4,8 @@ Checkout the Journal entries!
 We lost; never even made it to the starting line:
 [[RCA on cause of lost propulsion early in the race]]
 
-
+Tany may be back for 2016.
+Key items to address are speed, aesthetics (the ugly antenna) and reliability.
+With a lesser antenna we will need to go to an antonymous dive.
+Going autonomous means we could upgrade from the 27 MHz AM remote to a UHF unit since we no longer need to stay in contact while submerged.
 

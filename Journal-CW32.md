@@ -11,3 +11,4 @@ A few 74F02 are on order from Digikey. I like the "F" gates since they are ESD t
 The nacelles are a bit leaky. Not sure where the leak is yet.
 One bit of good news is the motor noise doesn't seem to be interfering with the receiver; and We don't even have the filter caps on them yet. 
 
+[[Journal CW33]]

@@ -10,7 +10,7 @@ Key items to address are speed, aesthetics (the ugly antenna) and reliability.
 With a lesser antenna we will need to go to an antonymous dive.
 Going autonomous means we could upgrade from the 27 MHz AM remote to a UHF unit since we no longer need to stay in contact while submerged.
 
-Here are the results (cribbed from http://emergentmedia.champlain.edu/2015/10/10/a-champbot-a-battle-a-victory/)
+Here are the 2015 Champbot Challenge results (cribbed from http://emergentmedia.champlain.edu/2015/10/10/a-champbot-a-battle-a-victory/)
 |=Team|=Design|=Time|=Other|=Total|
 |[[Rutland Area Robotics|http://rutlandarearobotics.org]]|487|200|50|737|
 |[[Champlain College MakerLab|http://www.champlain.edu/centers-of-excellence/emergent-media-center/makerlab]]|471|125|40|636|

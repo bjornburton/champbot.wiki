@@ -9,3 +9,6 @@ They have 3/8" holes and come with 0.125" pins.
 Current showed a peak of 80 A, a bit less than 14 A under load. That's much more than I was expecting. I'm not sure but I think I may need a stronger H-Bridge!
 
 The servo connectors are here too so I can make some nice harnesses.
+
+
+[[Journal CW25]]

@@ -4,13 +4,11 @@ For the props, two 3/8" bolts have been cross-drilled to accept the pins supplie
 
 The drive unit housings are partially assembled: 2" schedule 40 tubes bonded into unthreaded couplings. Onto those tubes go caps that were reamed for a slip-fit and drilled for the 12mm shafts. The other forward side of the coupling will get the same treatment, except the caps will handle wire entry. I'm using epoxy since it's more forgiving to work with. It's one of our favourite glues. 
 
-
-[[Journal CW26]]
-
 3mm thick shaft-seals will be bonded to the nose of the gearbox.
 
 Next, the motors will be mounted through the end-cap. It may get be tricky to seal. I want the torque to be carried through the cap and back into the tube so screws will secure the cap. I have some old closed-cell EPDM (exercise mat) that should make a fair gasket except there is a risk of it popping out. Maybe I'll keep an eye out for something better. 
 
+[[Journal CW26]]
 
 
 

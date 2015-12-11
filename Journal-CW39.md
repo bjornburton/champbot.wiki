@@ -20,3 +20,5 @@ Done
 16. Found cover screw
 15. A periodic ignition sequence for a windy day
 16. Increased PFI output 20% with larger plumbing
+
+[[Journal CW40]]

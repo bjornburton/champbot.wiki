@@ -1,9 +1,9 @@
-**The Champbot 2015 Wiki!**
+**The Tanny Wiki!**
+Built for the 2nd annual Champbot Challenge of 2015.
 Checkout the Journal entries!
 
 We lost; never even made it to the starting line.
 [[RCA on cause of lost propulsion early in the race]]
-
 
 Tanny may be back for [[2016|https://github.com/bjornburton/ChampBot2016/wiki/Home/_edit]].
 Key items to address are speed, aesthetics (the ugly antenna) and reliability.

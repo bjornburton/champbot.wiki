@@ -15,3 +15,4 @@ The ignitor is the module from an $8 Vipertek VTS-880-1 stun-gun. It's potted so
 # Eyes
 There needs to be a power light. We want the eyes to light up so they will double for this. Signage LEDs are on order from Digikey. I think the eyes will be ping-pong balls. Hopefully they don't melt from the fire!
   
+[[Journal CW35]]

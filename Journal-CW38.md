@@ -29,3 +29,5 @@ Items Found
 5. Rises from water under power (this was improved with the "drag bar" addition)
 6. TX antenna got broke. Must fix it
 7. Has significant torque reaction to compensate for 
+
+[[Journal CW39]]

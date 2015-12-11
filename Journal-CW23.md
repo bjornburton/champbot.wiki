@@ -8,7 +8,7 @@ We are going to convert the two PWC signals (throttle and turn) to two PWM signa
 
 We still need to encase the motors to create the water-tight drive units and mount them to the carrier assembly. 
 
-
+[[Journal CW24]]
 
 
 

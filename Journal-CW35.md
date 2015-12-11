@@ -15,5 +15,5 @@ The Trinket Pro's bootloader has been removed to improve boot speed. Interesting
 It looks part Tanystropheus and part Gungan.
 The head is made of a license plate and the eyes are made of ping-pong balls lit by red LEDs. They will be wired CW36.
 
-
+[[Journal CW36]]
 

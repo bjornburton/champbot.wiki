@@ -14,4 +14,5 @@ The copper butane evaporator coil seems OK. There is a bit of residual flame but
 
 # Head
 The neck is a curved length sch. 20 PVC. The head is aluminum (for fire) and ABS. It looks OK but we need a plan for the float drop. Champ needs to fully submerge before the drop. Maybe we can allow the float to float while submerged? Then ignite the target, and then drop the float. This is a rough sequence. 
-    
+
+[[Journal CW34]]

@@ -6,3 +6,5 @@ Upper(control) and lower(power) hulls are mostly designed and buoyancy numbers s
 
 #Electrical
 Not much happening except we have some Molex C-Line connectors to connect to the H-bridge and Trinkets. Much of the circuity is designed except we are considering lighting now. 
+
+[[Journal CW28]]

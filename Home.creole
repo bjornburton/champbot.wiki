@@ -1,11 +1,26 @@
 **The Champbot Wiki!**
 Checkout the Journal entries!
 
-We lost; never even made it to the starting line:
+We lost; never even made it to the starting line.
 [[RCA on cause of lost propulsion early in the race]]
+The race is the mandatory challenge.
 
-Tany may be back for 2016.
+Tanny may be back for [[2016|https://github.com/bjornburton/ChampBot2016/wiki/Home/_edit]].
 Key items to address are speed, aesthetics (the ugly antenna) and reliability.
 With a lesser antenna we will need to go to an antonymous dive.
 Going autonomous means we could upgrade from the 27 MHz AM remote to a UHF unit since we no longer need to stay in contact while submerged.
+
+Here are the results (cribbed from http://emergentmedia.champlain.edu/2015/10/10/a-champbot-a-battle-a-victory/)
+|=Team|=Design|=Time|=Other|=Total|
+|Rutland Area Robotics|487|200|50|737|
+|Champlain College MakerLab|471|125|40|636|
+|Team Pistol Shrimps|500||50|550|
+|Team Jadus|260|175|0|435|
+|Team Champduino|371||50|421|
+|foam Boat/Samuel & Dee Champlain|415|||415|
+|The Burtons|400|||400|
+|Monster Makers|185|150|50|385|
+|Robots 4 Kids|345|||345|
+|Monster Mash|340|||340|
+
 

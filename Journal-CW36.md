@@ -7,6 +7,6 @@
 * Write and install firmware (Done)
 * Install propulsion receiver.(Done)
 
-
+[[Testing on CW37]]
 [[Journal CW37]]
 

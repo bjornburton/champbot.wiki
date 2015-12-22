@@ -12,6 +12,8 @@
 
 [[http://www.digikey.com/]]
 
+[[http://www.mouser.com/]]
+
 [[http://stores.ebay.com/the-parts-room?_trksid=p2047675.l2563]]
 
 [[http://stores.ebay.com/apexrcproducts/]]

@@ -14,17 +14,17 @@ Key items to address are speed, aesthetics (the ugly antenna) and reliability.
 With a lesser antenna we will need to go to an antonymous dive.
 Going autonomous means we could upgrade from the 27 MHz AM remote to a UHF unit since we no longer need to stay in contact while submerged.
 
-Here are the 2015 Champbot Challenge results (cribbed from http://emergentmedia.champlain.edu/2015/10/10/a-champbot-a-battle-a-victory/)
+Here are the 2015 Champbot Challenge results (cribbed from http://emergentmedia.champlain.edu/2015/10/10/a-champbot-a-battle-a-victory/). The list is in point order.
 |Place|=Team|=Design|=Time|=Other|=Total|
 |1st|[[Rutland Area Robotics|http://rutlandarearobotics.org]]|487|200|50|737|
 |2nd|[[Champlain College MakerLab|http://www.champlain.edu/centers-of-excellence/emergent-media-center/makerlab]]|471|125|40|636|
-||Team Pistol Shrimps|500||50|550|
+|DNF|Team Pistol Shrimps|500||50|550|
 |3rd|Team Jadus|260|175|0|435|
-||Team Champduino|371||50|421|
-||foam Boat/Samuel & Dee Champlain|415|||415|
+|DNF|Team Champduino|371||50|421|
+|DNF|foam Boat/Samuel & Dee Champlain|415|||415|
 |DNF|The Burtons (That's Us!)|400|||400|
-||Monster Makers|185|150|50|385|
-||[[Robots 4 Kids|http://www.r4k2.com/]]|345|||345|
-||Monster Mash|340|||340|
+|4th|Monster Makers|185|150|50|385|
+|DNF|[[Robots 4 Kids|http://www.r4k2.com/]]|345|||345|
+|DNF|Monster Mash|340|||340|
 
 

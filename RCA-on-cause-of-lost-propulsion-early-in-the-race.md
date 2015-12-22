@@ -18,7 +18,7 @@ M8| FR2905||Z027N|  Gl25| M
 This is an odd mix of 5 lot-number/part-number pairs!
 Expectation is one part-number and no more than two lot-numbers.
 
-This may mean counterfeits, seconds or pulls were used. None of these 
+This may mean counterfeits, seconds or pulls were used.
 
 During the test I had a maximum of 14.7 Amps, but I didn't monitor the battery voltage. When I tested it, the battery was certainly in a less that fully charged state.
 

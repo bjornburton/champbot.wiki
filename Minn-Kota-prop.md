@@ -1,4 +1,4 @@
-Last year's challenge entries has all manner of prop issues. Undersized, in all cases. Fragile MakerBot and weak, inefficient sheet-metal in others. 
+Last year's challenge entries had all manner of prop issues. Undersized, in all cases. Fragile MakerBot and weak, inefficient sheet-metal in others. 
 After seeing the poor props from last year, we decided to focus on that by buying an engineered prop.
 Props for deep running, high-drag models are rare and, when located, costly.
 The solution was electric trolling motor prop of the smallest and lowest cost type: The $11 Min Kota MKP-2.

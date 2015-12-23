@@ -1,6 +1,6 @@
 **The Tanny Wiki!**
 Built for the 2nd annual Champbot Challenge of 2015.
-Checkout the Journal entries!
+Checkout the [[Journal entries|Journal CW23]]!
 
 We lost; never even made it to the starting line.
 [[RCA on cause of lost propulsion early in the race]]
